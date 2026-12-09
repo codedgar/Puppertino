@@ -1,0 +1,10 @@
+{
+  "name": "puppertino",
+  "description": "Design macOS and iOS style interfaces on the web that follow Apple's Human Interface Guidelines, with the Puppertino CSS framework.",
+  "version": "2.0.1",
+  "author": { "name": "Codedgar", "url": "https://codedgar.com" },
+  "homepage": "https://puppertino.com/docs/agent-skill/",
+  "repository": "https://github.com/codedgar/Puppertino",
+  "license": "MIT",
+  "keywords": ["macos", "ios", "apple", "human-interface-guidelines", "liquid-glass", "css", "design-system", "dark-mode"]
+}

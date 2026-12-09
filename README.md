@@ -18,6 +18,16 @@ It is plain CSS. There is no build step and there are no dependencies. Some comp
 
 **[Read the documentation](https://puppertino.com/)**
 
+## For AI agents
+
+Puppertino ships an agent skill in `skills/puppertino`: Apple's Human Interface Guidelines condensed, plus the markup of common macOS and iOS screens on the web, for Claude Code, Codex, Cursor and any tool that reads the Agent Skills format.
+
+```bash
+npx skills add codedgar/Puppertino
+```
+
+The docs are also published as plain text at [llms.txt](https://puppertino.com/llms.txt) and [llms-full.txt](https://puppertino.com/llms-full.txt). See [Agent skill](https://puppertino.com/docs/agent-skill/).
+
 ## Quick start
 
 Add one stylesheet to the `<head>` of your page.

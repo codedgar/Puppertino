@@ -1,0 +1,14 @@
+{
+  "name": "puppertino",
+  "owner": { "name": "Codedgar", "url": "https://codedgar.com" },
+  "plugins": [
+    {
+      "name": "puppertino",
+      "source": "./",
+      "description": "Design macOS and iOS style interfaces on the web that follow Apple's Human Interface Guidelines, with the Puppertino CSS framework.",
+      "version": "2.0.1",
+      "category": "design",
+      "keywords": ["macos", "ios", "apple", "human-interface-guidelines", "liquid-glass", "css"]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "name": "@codedgar/puppertino",
-  "version": "2.0.0",
-  "description": "A CSS framework based on Human Guidelines from Apple",
+  "version": "2.0.1",
+  "description": "CSS framework that brings the macOS 27 and iOS 27 design language to the web: 65 components, Liquid Glass, Apple system colors, type scale and dark mode, following Apple's Human Interface Guidelines. Plain CSS, no dependencies, no build step.",
   "main": "./dist/css/puppertino.css",
   "style": "./dist/css/puppertino.css",
   "files": [
@@ -73,7 +73,9 @@
     "build:css:mobile": "lightningcss --minify --bundle --browserslist dist/css/puppertino-mobile.css -o dist/css/puppertino-mobile.min.css",
     "prepublishOnly": "npm run build:css",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "lint:docs": "node tools/prose-lint/lint.mjs"
+    "lint:docs": "node tools/prose-lint/lint.mjs",
+    "research:seo": "node tools/seo-probe/demand.mjs",
+    "research:serps": "node tools/seo-probe/serps.mjs"
   },
   "browserslist": [
     ">= 0.5%",
@@ -86,13 +88,18 @@
   },
   "keywords": [
     "css",
-    "framework",
-    "ui",
-    "uikit",
-    "apple",
+    "css-framework",
     "macos",
+    "ios",
+    "apple",
+    "human-interface-guidelines",
+    "liquid-glass",
+    "glassmorphism",
     "design-system",
-    "components"
+    "dark-mode",
+    "ui",
+    "components",
+    "cupertino"
   ],
   "author": "Codedgar",
   "license": "MIT",
